@@ -1,59 +1,69 @@
-# VagaSmart
+## VagaSmart – Parking Reservation System
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.10.
+VagaSmart is an academic full-stack project designed to manage parking space reservations.
+The system allows users to register, authenticate, and reserve parking spots by storing personal and vehicle information.
 
-## Development server
+This project was developed to demonstrate my current technical level in building integrated front-end and back-end applications using modern web technologies.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## Features
+- User authentication (login and registration)
+- Vehicle registration (license plate, model, and related data)
+- Parking spot reservation
+- Persistent data storage using a database
+- Form validation
+- Protected routes and authenticated access
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+>  Note  
+> This project focuses on data management and the reservation flow.  
+> It does not include intelligent parking analysis, availability prediction, or automation features.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Architecture
+VagaSmart follows a separated front-end and back-end architecture:
 
-```bash
-ng generate component component-name
-```
+- **Front-end:** Angular application responsible for the user interface and user interactions  
+- **Back-end:** REST API (maintained in a separate repository)  
+- **Database:** External relational database used for persistent storage
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+The front-end communicates with the back-end through HTTP requests to handle authentication, data submission, and data retrieval.
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+## Technologies
 
-To build the project run:
+### Front-end
+- Angular
+- TypeScript
+- HTML5
+- CSS3
 
-```bash
-ng build
-```
+### Back-end
+- REST API (separate repository)
+- Relational Database
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## Related Repositories
+- Back-end API: *(add link here)*
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+---
 
-```bash
-ng test
-```
+## Contributors
+This project was developed collaboratively with university colleagues.
 
-## Running end-to-end tests
+- [Ademir Arruda](https://github.com/Ademir2303)  
+- [Gabriel Coutinho](https://github.com/gabrielcoutinhoDL)
+- [Rafael Maranhão](https://github.com/rafaelfmaranhao)  
+- [João Henrique](https://github.com/JoaoHenriquelm)  
+- [Diego](https://github.com/dieguin0019)  
+- [Samuel Vitor](https://github.com/Samuel-Vitor444)
 
-For end-to-end (e2e) testing, run:
+This repository represents my personal version of the project for portfolio purposes.
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Purpose
+This academic project is intended for learning and portfolio use and represents my current technical skills in front-end and full-stack dev
